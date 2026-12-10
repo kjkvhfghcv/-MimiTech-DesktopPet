@@ -1,0 +1,9 @@
+The entire program is built in a Python 3.8+ environment.
+Installation:
+1. Unzip the file.
+2. Open the folder.
+3. Run the "Install Mimi" file (this is the installer).
+4. Select your preferred language (PL/EN) and other available options, including your chosen character.
+5. The character will appear on your desktop; left-click on it to open a list of various features.
+My TikTok: MimiTech
+I apologize for the minor software bugs; I would love to see a review on your TikTok account :)
